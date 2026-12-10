@@ -3,156 +3,156 @@
   "start_value": 1000000.0,
   "reset_date": "2026-03-20",
   "cash": 26777.59,
-  "total_value": 1086455.99,
+  "total_value": 1069799.07,
   "holdings": {
     "NVDA": {
       "shares": 257.907422,
       "cost_basis": 192.8396,
-      "last_price": 130.76,
+      "last_price": 127.2,
       "bought_date": "2026-02-24"
     },
     "PLTR": {
       "shares": 337.140073,
       "cost_basis": 128.84,
-      "last_price": 183.24,
+      "last_price": 185.41,
       "bought_date": "2026-02-24"
     },
     "INTU": {
       "shares": 117.904059,
       "cost_basis": 358.71,
-      "last_price": 282.425,
+      "last_price": 274.415,
       "bought_date": "2026-02-24"
     },
     "MSFT": {
       "shares": 108.305403,
       "cost_basis": 389.0,
-      "last_price": 465.51,
+      "last_price": 450.425,
       "bought_date": "2026-02-24"
     },
     "NEM": {
       "shares": 332.364588,
       "cost_basis": 123.8394,
-      "last_price": 114.06,
+      "last_price": 108.58,
       "bought_date": "2026-02-24"
     },
     "LLY": {
       "shares": 39.03197,
       "cost_basis": 1042.15,
-      "last_price": 1413.62,
+      "last_price": 1387.145,
       "bought_date": "2026-02-24"
     },
     "BX": {
       "shares": 345.987534,
       "cost_basis": 116.41,
-      "last_price": 120.605,
+      "last_price": 113.36,
       "bought_date": "2026-02-24"
     },
     "AVGO": {
       "shares": 121.779333,
       "cost_basis": 325.49,
-      "last_price": 316.11,
+      "last_price": 328.3101,
       "bought_date": "2026-02-24"
     },
     "LVS": {
       "shares": 714.259837,
       "cost_basis": 55.05,
-      "last_price": 37.2,
+      "last_price": 36.67,
       "bought_date": "2026-02-24"
     },
     "MCO": {
       "shares": 85.841821,
       "cost_basis": 451.594,
-      "last_price": 502.62,
+      "last_price": 481.63,
       "bought_date": "2026-02-24"
     },
     "AMD": {
       "shares": 180.17617,
       "cost_basis": 213.84,
-      "last_price": 424.865,
+      "last_price": 419.75,
       "bought_date": "2026-02-24"
     },
     "MA": {
       "shares": 77.367212,
       "cost_basis": 498.0,
-      "last_price": 675.22,
+      "last_price": 665.8472,
       "bought_date": "2026-02-24"
     },
     "ES": {
       "shares": 516.131716,
       "cost_basis": 74.344,
-      "last_price": 71.6,
+      "last_price": 70.77,
       "bought_date": "2026-02-24"
     },
     "BR": {
       "shares": 215.243551,
       "cost_basis": 176.808,
-      "last_price": 195.34,
+      "last_price": 194.24,
       "bought_date": "2026-02-24"
     },
     "HOOD": {
       "shares": 517.485725,
       "cost_basis": 73.39,
-      "last_price": 71.74,
+      "last_price": 70.6557,
       "bought_date": "2026-02-24"
     },
     "ADBE": {
       "shares": 148.527793,
       "cost_basis": 255.17,
-      "last_price": 213.955,
+      "last_price": 202.33,
       "bought_date": "2026-02-24"
     },
     "INCY": {
       "shares": 372.734672,
       "cost_basis": 101.05,
-      "last_price": 116.0953,
+      "last_price": 116.885,
       "bought_date": "2026-02-24"
     },
     "IBM": {
       "shares": 163.563775,
       "cost_basis": 229.32,
-      "last_price": 286.77,
+      "last_price": 280.92,
       "bought_date": "2026-02-24"
     },
     "LRCX": {
       "shares": 150.047411,
       "cost_basis": 243.9577,
-      "last_price": 188.15,
+      "last_price": 183.575,
       "bought_date": "2026-02-24"
     },
     "TER": {
       "shares": 101.573071,
       "cost_basis": 345.42,
-      "last_price": 223.5957,
+      "last_price": 219.02,
       "bought_date": "2026-05-04"
     },
     "PTC": {
       "shares": 354.568198,
       "cost_basis": 124.55,
-      "last_price": 196.805,
+      "last_price": 196.49,
       "bought_date": "2026-07-06"
     },
     "STX": {
       "shares": 42.37791,
       "cost_basis": 856.13,
-      "last_price": 520.6,
+      "last_price": 526.4675,
       "bought_date": "2026-08-03"
     },
     "GOOGL": {
       "shares": 147.113796,
       "cost_basis": 354.3,
-      "last_price": 284.61,
+      "last_price": 274.57,
       "bought_date": "2026-08-10"
     },
     "APH": {
       "shares": 298.168455,
       "cost_basis": 169.18,
-      "last_price": 77.06,
+      "last_price": 75.08,
       "bought_date": "2026-08-10"
     },
     "HAS": {
       "shares": 534.444067,
       "cost_basis": 93.52,
-      "last_price": 117.75,
+      "last_price": 118.7,
       "bought_date": "2026-08-10"
     }
   },
@@ -1376,6 +1376,11 @@
       "date": "2026-12-09",
       "value": 1086455.99,
       "cash": 26777.59
+    },
+    {
+      "date": "2026-12-10",
+      "value": 1069799.07,
+      "cash": 26777.59
     }
   ],
   "spy_history": [
@@ -2181,7 +2186,11 @@
     },
     {
       "date": "2026-12-09",
-      "value": 1061767.92
+      "value": 1062647.62
+    },
+    {
+      "date": "2026-12-10",
+      "value": 1043014.83
     }
   ],
   "trades": [
@@ -2488,5 +2497,5 @@
       "cost": 49981.21
     }
   ],
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-10"
 }
